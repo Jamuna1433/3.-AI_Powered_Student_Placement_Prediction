@@ -1,0 +1,32 @@
+
+AI-POWERED STUDENT PLACEMENT PREDICTION
+======================================
+
+Dataset: student_placement.csv
+
+Target Column: placement_status
+
+Total Records: 100000
+Training Records: 80000
+Testing Records: 20000
+
+Best Model: LightGBM Classifier
+
+Evaluation Metrics
+------------------
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1 Score: 1.0000
+
+Classification Report
+---------------------
+              precision    recall  f1-score   support
+
+  Not Placed       1.00      1.00      1.00      9108
+      Placed       1.00      1.00      1.00     10892
+
+    accuracy                           1.00     20000
+   macro avg       1.00      1.00      1.00     20000
+weighted avg       1.00      1.00      1.00     20000
+
